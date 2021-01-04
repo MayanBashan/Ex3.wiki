@@ -3,7 +3,7 @@ This project consists of 2 public classes:
 1. DiGraph - representation of the directed weighted graph itself
 2. GraphAlgo - representations of the algorithmic queries on the graph.
  
-These classes support the following functions:
+These classes support the following functions:<br/>
 
 ## DiGraph
 ```
@@ -30,5 +30,4 @@ These classes support the following functions:
 - connected_components() - list of lists - each list in the list that is returned, contains all nodes that scc.
 ```
 
-<!-- tessssssss-->
-Do notice - a full explanation about each and every function appears inside it in the code itself.
+**Do notice - a full explanation about each and every function appears inside it in the code itself.**
