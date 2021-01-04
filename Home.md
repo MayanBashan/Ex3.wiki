@@ -5,7 +5,7 @@ This project is divided into to main sections:
 Please view the following quick navigation toolbars to explore more on each of those sections.
 
 ## Weighted & Directed Graph Implementation
-- [How To Run - Weighted & Directed Graph](https://github.com/Yuval-Moshe/Ex2/wiki/How-To-Run---Weighted-&-Directed-Graph)
+- [How To Run - Weighted & Directed Graph](https://github.com/MayanBashan/Ex3/wiki/How-To-Run-Weighted-&-Directed-Graph)
 - [Weighted & Directed Graph - Explanation ](https://github.com/MayanBashan/Ex3/wiki/Weighted-&-Directed-Graph-Explanation)
 - [Supported Functions](https://github.com/Yuval-Moshe/Ex2/wiki/Supported-Functions)
 
