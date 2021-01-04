@@ -10,5 +10,5 @@ Please view the following quick navigation toolbars to explore more on each of t
 - [Supported Functions](https://github.com/MayanBashan/Ex3/wiki/Supported-Functions)
 
 ## Performance Comparison
-- [Ex3 vs Ex2](https://github.com/MayanBashan/Ex3/wiki/Performance-Comparison-Ex2)
-- [Ex3 vs NetworkX](https://github.com/MayanBashan/Ex3/wiki/Performance-Comparison-NetworkX)
+- [Performance Comparison Ex2](https://github.com/MayanBashan/Ex3/wiki/Performance-Comparison-Ex2)
+- [Performance Comparison NetworkX](https://github.com/MayanBashan/Ex3/wiki/Performance-Comparison-NetworkX)
