@@ -3,7 +3,7 @@
 ## Performance Comparison Ex2
 
 Here are our current project [(Ex3)](https://github.com/MayanBashan/Ex3.git) implementation results VS our previous project [(Ex2)](https://github.com/Yuval-Moshe/Ex2.git) task implementation:
-We ran the tests on 6 graphs (which appears in the [data](https://github.com/MayanBashan/Ex3/tree/main/data) directory as json files), while testing the following functions: <br />
+We ran the tests on 6 graphs (which appear in the [data](https://github.com/MayanBashan/Ex3/tree/main/data) directory as json files), while testing the following functions: <br />
 
 #### Shortest Path comparison: <br />
 
