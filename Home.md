@@ -14,5 +14,8 @@ Please view the following quick navigation toolbars to explore more on each of t
 - [Performance Comparison NetworkX](https://github.com/MayanBashan/Ex3/wiki/Performance-Comparison-NetworkX)
 
 
-This is an example of a graph that is being visualized by the plot_graph() method:
+
+
 ![](https://github.com/MayanBashan/Ex3/blob/main/data/graph__plot.png)
+
+Above is an example of the plot_graph GraphAlgo method, which visualizing the graph itself.
