@@ -10,6 +10,7 @@ Please view the following quick navigation toolbars to explore more on each of t
 - [Supported Functions](https://github.com/MayanBashan/Ex3/wiki/Supported-Functions)
 
 ## Performance Comparison
+- [Computer Specifications](https://github.com/MayanBashan/Ex3/wiki/Computer-Specifications)
 - [Performance Comparison Ex2](https://github.com/MayanBashan/Ex3/wiki/Performance-Comparison-Ex2)
 - [Performance Comparison NetworkX](https://github.com/MayanBashan/Ex3/wiki/Performance-Comparison-NetworkX)
 
