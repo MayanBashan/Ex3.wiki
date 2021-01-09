@@ -28,6 +28,7 @@ These classes support the following functions:<br/>
 - shortest_path() - returns the shortest path distance between src to dst, as well a list of the path itself.
 - connected_component() - returns a list of all nodes in the connected component of the given node.
 - connected_components() - list of lists - each list in the list that is returned, contains all nodes that scc.
+- plot_graph() - this function plots the current DiGraph of this GraphAlgo using the matplotlib library.
 ```
 
 **Do notice - a full explanation about each and every function appears inside it in the code itself.**
